@@ -1,11 +1,14 @@
-import { profile } from "@/data/resume";
+import { profile, skills } from "@/data/resume";
 import Reveal from "./ui/Reveal";
 import SectionLabel from "./ui/SectionLabel";
 
+const techCount = skills.flatMap((group) => group.items).length;
+const techStat = `${Math.floor(techCount / 5) * 5}+`;
+
 const STATS = [
-  { value: "1.5+", label: "Years Experience" },
   { value: "1,000+", label: "Users In Production" },
   { value: "300+", label: "DSA Problems Solved" },
+  { value: techStat, label: "Technologies Used" },
 ];
 
 export default function About() {

@@ -5,7 +5,7 @@ export const profile = {
   phone: "+91 6375310709",
   email: "kavyaarora1302@gmail.com",
   summary:
-    "1.5+ years shipping software used by 1,000+ people in production. Strong in React, Node.js, Express.js, SQL, Git, and DSA — with a habit of learning fast, working well in Agile teams, and building software that's clean, reliable, and genuinely useful.",
+    "I ship software used by 1,000+ people in production, with a strong grip on React, Node.js, Express.js, SQL, Git, and DSA. I learn fast, work well in Agile teams, and care about building software that's clean, reliable, and genuinely useful.",
   links: {
     linkedin: "#",
     github: "#",
