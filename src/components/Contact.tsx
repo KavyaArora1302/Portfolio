@@ -43,6 +43,8 @@ export default function Contact() {
             <a
               key={social.label}
               href={social.href}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-ink/70 transition-colors hover:text-ink"
             >
               <social.icon size={16} className="text-gold" />

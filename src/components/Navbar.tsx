@@ -60,6 +60,8 @@ export default function Navbar() {
 
         <a
           href="/resume/Kavya_Arora_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
           className="hidden rounded-full border border-ink px-5 py-2 font-mono text-xs uppercase tracking-[0.2em] text-ink transition-colors hover:bg-ink hover:text-cream-soft md:inline-flex"
         >
           Resume
@@ -98,6 +100,8 @@ export default function Navbar() {
               <li>
                 <a
                   href="/resume/Kavya_Arora_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="mt-2 inline-block rounded-full border border-ink px-5 py-2 font-mono text-xs uppercase tracking-[0.2em] text-ink"
                 >
                   Resume

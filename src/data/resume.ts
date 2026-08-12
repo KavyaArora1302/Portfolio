@@ -7,9 +7,9 @@ export const profile = {
   summary:
     "I ship software used by 1,000+ people in production, with a strong grip on React, Node.js, Express.js, SQL, Git, and DSA. I learn fast, work well in Agile teams, and care about building software that's clean, reliable, and genuinely useful.",
   links: {
-    linkedin: "#",
-    github: "#",
-    leetcode: "#",
+    linkedin: "https://www.linkedin.com/in/kavya-arora-92a989225/",
+    github: "https://github.com/KavyaArora1302",
+    leetcode: "https://leetcode.com/u/Kavya_Arora13/",
   },
 };
 
