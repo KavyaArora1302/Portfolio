@@ -29,7 +29,7 @@ export default function Education() {
                   <p className="mt-2 font-sans text-muted">{item.school}</p>
                 </div>
               </div>
-              <p className="whitespace-nowrap font-serif text-4xl text-ink sm:pl-6">
+              <p className="whitespace-nowrap font-serif text-2xl text-ink sm:pl-6">
                 {item.detail}
               </p>
             </div>
