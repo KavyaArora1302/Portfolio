@@ -70,7 +70,7 @@ export default function Hero() {
         transition={{ duration: 0.8, delay: 1.25 }}
         className="max-w-xl text-balance text-center font-serif text-xl italic text-muted sm:text-2xl"
       >
-        Building reliable, user-focused software — one clean commit at a time.
+        I build reliable software that people actually enjoy using.
       </motion.p>
 
       <motion.div
