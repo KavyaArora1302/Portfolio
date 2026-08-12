@@ -1,3 +1,4 @@
+import { GraduationCap } from "lucide-react";
 import { education } from "@/data/resume";
 import Reveal from "./ui/Reveal";
 import SectionLabel from "./ui/SectionLabel";
@@ -12,20 +13,23 @@ export default function Education() {
         </h2>
       </Reveal>
 
-      <div className="mt-16 divide-y divide-line border-y border-line">
+      <div className="mt-16 flex flex-col gap-6">
         {education.map((item, i) => (
           <Reveal key={item.degree} delay={i * 0.1}>
-            <div className="grid gap-3 py-10 sm:grid-cols-[1fr_auto] sm:items-center sm:gap-10">
-              <div>
-                <p className="font-mono text-xs uppercase tracking-[0.2em] text-gold">
-                  {item.period}
-                </p>
-                <h3 className="mt-3 font-serif text-3xl leading-tight text-ink-deep sm:text-4xl">
-                  {item.degree}
-                </h3>
-                <p className="mt-2 font-sans text-muted">{item.school}</p>
+            <div className="flex flex-col gap-6 rounded-2xl border border-line bg-cream-soft p-8 sm:flex-row sm:items-center sm:justify-between sm:p-10">
+              <div className="flex gap-5">
+                <GraduationCap className="mt-1 shrink-0 text-gold" size={28} />
+                <div>
+                  <p className="font-mono text-xs uppercase tracking-[0.2em] text-gold">
+                    {item.period}
+                  </p>
+                  <h3 className="mt-3 font-serif text-3xl leading-tight text-ink-deep sm:text-4xl">
+                    {item.degree}
+                  </h3>
+                  <p className="mt-2 font-sans text-muted">{item.school}</p>
+                </div>
               </div>
-              <p className="font-serif text-4xl text-ink sm:text-right sm:text-5xl">
+              <p className="whitespace-nowrap font-serif text-4xl text-ink sm:pl-6">
                 {item.detail}
               </p>
             </div>
