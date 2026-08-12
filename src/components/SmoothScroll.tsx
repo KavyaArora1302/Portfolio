@@ -9,7 +9,7 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);
 
-    const lenis = new Lenis({ autoRaf: false });
+    const lenis = new Lenis({ autoRaf: false, lerp: 0.15, wheelMultiplier: 1.1 });
     lenis.on("scroll", ScrollTrigger.update);
 
     const update = (time: number) => lenis.raf(time * 1000);

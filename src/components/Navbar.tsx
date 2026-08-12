@@ -37,7 +37,7 @@ export default function Navbar() {
       animate={{ y: hidden ? "-100%" : "0%" }}
       transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
-        scrolled ? "bg-cream/85 backdrop-blur-md border-b border-line" : ""
+        scrolled ? "bg-cream/97 border-b border-line" : ""
       }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-5 sm:px-10">

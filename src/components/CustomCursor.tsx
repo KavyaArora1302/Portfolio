@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import gsap from "gsap";
 
 export default function CustomCursor() {
   const dotRef = useRef<HTMLDivElement>(null);
@@ -32,23 +33,21 @@ export default function CustomCursor() {
       ring.style.setProperty("--opacity", target ? "0.5" : "1");
     };
 
-    let raf = 0;
     const tick = () => {
       ringX += (mouseX - ringX) * 0.18;
       ringY += (mouseY - ringY) * 0.18;
       ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%) scale(var(--scale, 1))`;
-      raf = requestAnimationFrame(tick);
     };
 
     window.addEventListener("mousemove", onMove);
     window.addEventListener("mouseover", onOver);
-    raf = requestAnimationFrame(tick);
+    gsap.ticker.add(tick);
 
     return () => {
       document.body.classList.remove("has-custom-cursor");
       window.removeEventListener("mousemove", onMove);
       window.removeEventListener("mouseover", onOver);
-      cancelAnimationFrame(raf);
+      gsap.ticker.remove(tick);
     };
   }, []);
 
