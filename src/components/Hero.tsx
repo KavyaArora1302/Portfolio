@@ -46,7 +46,7 @@ export default function Hero() {
         transition={{ duration: 0.7, delay: 0.1 }}
         className="font-mono text-xs uppercase tracking-[0.4em] text-gold"
       >
-        Software Engineer · {profile.location}
+        Software Engineer
       </motion.p>
 
       <h1
