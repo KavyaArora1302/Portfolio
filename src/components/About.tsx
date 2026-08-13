@@ -13,7 +13,7 @@ const STATS = [
 
 export default function About() {
   return (
-    <section id="about" className="mx-auto max-w-6xl px-6 py-28 sm:px-10">
+    <section id="about" className="mx-auto max-w-6xl px-6 py-16 sm:px-10">
       <Reveal>
         <SectionLabel>About</SectionLabel>
       </Reveal>

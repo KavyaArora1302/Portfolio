@@ -6,7 +6,7 @@ import TiltCard from "./ui/TiltCard";
 
 export default function Projects() {
   return (
-    <section id="projects" className="mx-auto max-w-6xl px-6 py-28 sm:px-10">
+    <section id="projects" className="mx-auto max-w-6xl px-6 py-16 sm:px-10">
       <Reveal className="text-center">
         <SectionLabel>Projects</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl text-ink-deep sm:text-5xl">

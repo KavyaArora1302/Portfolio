@@ -13,7 +13,7 @@ const SOCIALS = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto max-w-4xl px-6 py-28 text-center sm:px-10">
+    <section id="contact" className="mx-auto max-w-4xl px-6 py-16 text-center sm:px-10">
       <Reveal>
         <SectionLabel>Contact</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl leading-tight text-ink-deep sm:text-6xl">

@@ -17,7 +17,7 @@ const tag = {
 
 export default function Skills() {
   return (
-    <section id="skills" className="mx-auto max-w-6xl px-6 py-28 sm:px-10">
+    <section id="skills" className="mx-auto max-w-6xl px-6 py-16 sm:px-10">
       <Reveal className="text-center">
         <SectionLabel>Skills</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl text-ink-deep sm:text-5xl">

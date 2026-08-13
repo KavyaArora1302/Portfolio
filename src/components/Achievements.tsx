@@ -10,7 +10,7 @@ const ICONS = [Trophy, Code2];
 
 export default function Achievements() {
   return (
-    <section className="mx-auto max-w-4xl px-6 py-24 sm:px-10">
+    <section className="mx-auto max-w-4xl px-6 py-16 sm:px-10">
       <Reveal className="text-center">
         <SectionLabel>Achievements</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl text-ink-deep sm:text-5xl">

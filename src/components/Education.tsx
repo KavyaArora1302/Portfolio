@@ -5,7 +5,7 @@ import SectionLabel from "./ui/SectionLabel";
 
 export default function Education() {
   return (
-    <section id="education" className="mx-auto max-w-5xl px-6 py-28 sm:px-10">
+    <section id="education" className="mx-auto max-w-5xl px-6 py-16 sm:px-10">
       <Reveal className="text-center">
         <SectionLabel>Education</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl text-ink-deep sm:text-5xl">

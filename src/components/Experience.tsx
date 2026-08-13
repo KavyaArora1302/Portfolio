@@ -15,7 +15,7 @@ export default function Experience() {
   const lineScale = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section id="experience" className="mx-auto max-w-3xl px-6 py-28 sm:px-10">
+    <section id="experience" className="mx-auto max-w-3xl px-6 py-16 sm:px-10">
       <Reveal className="text-center">
         <SectionLabel>Experience</SectionLabel>
         <h2 className="mt-6 font-serif text-4xl text-ink-deep sm:text-5xl">
